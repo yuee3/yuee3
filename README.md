@@ -3,21 +3,21 @@
 </div>
 
 <!-- PRS:START -->
-共合并 **24** 个 PR，覆盖 **13** 个仓库，累计 **784,400** ★
+共合并 **24** 个 PR，覆盖 **13** 个仓库，累计 **784,751** ★
 
 | 仓库 | ⭐ | 已合并 PR |
 |---|---|---|
-| [langgenius/dify](https://github.com/langgenius/dify) | 162,504 | [#42753](https://github.com/langgenius/dify/pull/42753) · [#45816](https://github.com/langgenius/dify/pull/45816) · [#45895](https://github.com/langgenius/dify/pull/45895) |
-| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,443 | [#40815](https://github.com/langchain-ai/langchain/pull/40815) |
-| [immich-app/immich](https://github.com/immich-app/immich) | 120,958 | [#32549](https://github.com/immich-app/immich/pull/32549) |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,220 | [#20736](https://github.com/infiniflow/ragflow/pull/20736) |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 86,178 | [#6593](https://github.com/bytedance/deer-flow/pull/6593) |
-| [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | 47,563 | [#20540](https://github.com/siyuan-note/siyuan/pull/20540) |
-| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,260 | [#6123](https://github.com/volcengine/OpenViking/pull/6123) |
-| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 31,081 | [#2222](https://github.com/assafelovic/gpt-researcher/pull/2222) |
-| [marimo-team/marimo](https://github.com/marimo-team/marimo) | 23,937 | [#11230](https://github.com/marimo-team/marimo/pull/11230) |
-| [redux-saga/redux-saga](https://github.com/redux-saga/redux-saga) | 22,405 | [#2789](https://github.com/redux-saga/redux-saga/pull/2789) |
-| [langchain-ai/docs](https://github.com/langchain-ai/docs) | 462 | [#6361](https://github.com/langchain-ai/docs/pull/6361) |
-| [lacs-project/sysknife](https://github.com/lacs-project/sysknife) | 370 | [#487](https://github.com/lacs-project/sysknife/pull/487) · [#515](https://github.com/lacs-project/sysknife/pull/515) · [#564](https://github.com/lacs-project/sysknife/pull/564) · [#592](https://github.com/lacs-project/sysknife/pull/592) · [#751](https://github.com/lacs-project/sysknife/pull/751) · [#764](https://github.com/lacs-project/sysknife/pull/764) · [#771](https://github.com/lacs-project/sysknife/pull/771) · [#782](https://github.com/lacs-project/sysknife/pull/782) · [#791](https://github.com/lacs-project/sysknife/pull/791) |
+| [langgenius/dify](https://github.com/langgenius/dify) | 162,567 | [#42753](https://github.com/langgenius/dify/pull/42753) · [#45816](https://github.com/langgenius/dify/pull/45816) · [#45895](https://github.com/langgenius/dify/pull/45895) |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,468 | [#40815](https://github.com/langchain-ai/langchain/pull/40815) |
+| [immich-app/immich](https://github.com/immich-app/immich) | 121,030 | [#32549](https://github.com/immich-app/immich/pull/32549) |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,271 | [#20736](https://github.com/infiniflow/ragflow/pull/20736) |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 86,218 | [#6593](https://github.com/bytedance/deer-flow/pull/6593) |
+| [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | 47,578 | [#20540](https://github.com/siyuan-note/siyuan/pull/20540) |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,309 | [#6123](https://github.com/volcengine/OpenViking/pull/6123) |
+| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 31,089 | [#2222](https://github.com/assafelovic/gpt-researcher/pull/2222) |
+| [marimo-team/marimo](https://github.com/marimo-team/marimo) | 23,958 | [#11230](https://github.com/marimo-team/marimo/pull/11230) |
+| [redux-saga/redux-saga](https://github.com/redux-saga/redux-saga) | 22,404 | [#2789](https://github.com/redux-saga/redux-saga/pull/2789) |
+| [langchain-ai/docs](https://github.com/langchain-ai/docs) | 464 | [#6361](https://github.com/langchain-ai/docs/pull/6361) |
+| [lacs-project/sysknife](https://github.com/lacs-project/sysknife) | 376 | [#487](https://github.com/lacs-project/sysknife/pull/487) · [#515](https://github.com/lacs-project/sysknife/pull/515) · [#564](https://github.com/lacs-project/sysknife/pull/564) · [#592](https://github.com/lacs-project/sysknife/pull/592) · [#751](https://github.com/lacs-project/sysknife/pull/751) · [#764](https://github.com/lacs-project/sysknife/pull/764) · [#771](https://github.com/lacs-project/sysknife/pull/771) · [#782](https://github.com/lacs-project/sysknife/pull/782) · [#791](https://github.com/lacs-project/sysknife/pull/791) |
 | [rajfirke/provena](https://github.com/rajfirke/provena) | 19 | [#203](https://github.com/rajfirke/provena/pull/203) · [#204](https://github.com/rajfirke/provena/pull/204) |
 <!-- PRS:END -->
